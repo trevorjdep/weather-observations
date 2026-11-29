@@ -586,3 +586,11 @@
 {"timestamp":"2026-11-29T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.89,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":71.605099485411,"qualityControl":"V"}}
 {"timestamp":"2026-11-29T01:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.57,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":75.799579504731,"qualityControl":"V"}}
 {"timestamp":"2026-11-29T02:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.86,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":84.411476165933,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.29,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.921477400477,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T04:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.44,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.850992689973,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.64,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":94.126281521485,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T06:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.76,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":94.806011581221,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T07:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.46,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":96.777573558577,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.61,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":97.195987825179,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.39,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":96.568722021266,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.49,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":96.985619395698,"qualityControl":"V"}}
