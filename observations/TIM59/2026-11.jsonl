@@ -579,3 +579,11 @@
 {"timestamp":"2026-11-29T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":3.85,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-11-29T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.96,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-11-29T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.06,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.04,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T12:00:00+00:00"}
+{"timestamp":"2026-11-29T13:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.75,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T14:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.47,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T15:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.64,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T16:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":1.39,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T17:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.7,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-11-29T18:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":2.06,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
