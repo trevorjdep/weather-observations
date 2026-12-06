@@ -103,3 +103,12 @@
 {"timestamp":"2026-12-05T23:00:00+00:00"}
 {"timestamp":"2026-12-06T01:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.67,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":75.975108154879,"qualityControl":"V"}}
 {"timestamp":"2026-12-06T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.49,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":56.43678152259,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T04:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.49,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":63.408032543995,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T05:00:00+00:00"}
+{"timestamp":"2026-12-06T06:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.75,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":50.586835674056,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T07:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.67,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":52.033500387812,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.67,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":48.848806233773,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.53,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":49.560363267832,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T10:00:00+00:00"}
+{"timestamp":"2026-12-06T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.77,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":50.85501951929,"qualityControl":"V"}}
+{"timestamp":"2026-12-06T12:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.84,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":52.693931062322,"qualityControl":"V"}}
