@@ -162,3 +162,12 @@
 {"timestamp":"2026-12-08T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.66,"qualityControl":"V"},"windSpeed":{"unitCode":"wmoUnit:km_h-1","value":50.652,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":76.068,"qualityControl":"S"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":205.5,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-08T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.46,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":74.7,"qualityControl":"S"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-08T12:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.9,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-08T13:00:00+00:00"}
+{"timestamp":"2026-12-08T14:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.94,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":90.792,"qualityControl":"S"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-08T15:00:00+00:00"}
+{"timestamp":"2026-12-08T17:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.21,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":88.776,"qualityControl":"S"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-08T18:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.41,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":99.864,"qualityControl":"S"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-08T19:00:00+00:00"}
+{"timestamp":"2026-12-08T20:00:00+00:00"}
+{"timestamp":"2026-12-08T21:00:00+00:00"}
+{"timestamp":"2026-12-08T23:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.17,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
