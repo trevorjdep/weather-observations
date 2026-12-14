@@ -257,3 +257,14 @@
 {"timestamp":"2026-12-13T18:00:00+00:00"}
 {"timestamp":"2026-12-13T19:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.45,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-13T20:00:00+00:00"}
+{"timestamp":"2026-12-13T21:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.09,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-13T23:00:00+00:00"}
+{"timestamp":"2026-12-14T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.01,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T01:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.02,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.23,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T04:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.45,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.74,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T06:00:00+00:00"}
+{"timestamp":"2026-12-14T07:00:00+00:00"}
+{"timestamp":"2026-12-14T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.82,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-14T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.68,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
