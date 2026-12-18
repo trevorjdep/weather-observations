@@ -337,3 +337,5 @@
 {"timestamp":"2026-12-17T21:00:00+00:00"}
 {"timestamp":"2026-12-17T22:00:00+00:00"}
 {"timestamp":"2026-12-17T23:00:00+00:00"}
+{"timestamp":"2026-12-18T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.14,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":99.778778259961,"qualityControl":"V"}}
+{"timestamp":"2026-12-18T01:00:00+00:00"}
