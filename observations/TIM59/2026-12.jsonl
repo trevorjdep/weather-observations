@@ -388,3 +388,6 @@
 {"timestamp":"2026-12-20T17:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.05,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-20T18:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.22,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-20T19:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.16,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-20T20:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":0.29,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":93.810282787045,"qualityControl":"V"}}
+{"timestamp":"2026-12-20T22:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.19,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.536119055321,"qualityControl":"V"}}
+{"timestamp":"2026-12-20T23:00:00+00:00"}
