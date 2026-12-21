@@ -424,3 +424,6 @@
 {"timestamp":"2026-12-20T21:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-0.17,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
 {"timestamp":"2026-12-20T22:00:00+00:00"}
 {"timestamp":"2026-12-20T23:00:00+00:00"}
+{"timestamp":"2026-12-21T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.2,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":98.593983975256,"qualityControl":"V"}}
+{"timestamp":"2026-12-21T01:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.96,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":96.969018395413,"qualityControl":"V"}}
+{"timestamp":"2026-12-21T02:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.91,"qualityControl":"S"},"windSpeed":{"unitCode":"wmoUnit:km_h-1","value":68.976,"qualityControl":"S"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":95.004,"qualityControl":"C"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":162.2,"qualityControl":"S"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":96.751816431269,"qualityControl":"S"}}

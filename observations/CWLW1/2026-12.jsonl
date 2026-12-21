@@ -364,3 +364,4 @@
 {"timestamp":"2026-12-20T20:15:00+00:00"}
 {"timestamp":"2026-12-20T21:15:00+00:00"}
 {"timestamp":"2026-12-20T22:15:00+00:00"}
+{"timestamp":"2026-12-20T23:15:00+00:00","windSpeed":{"unitCode":"wmoUnit:km_h-1","value":30.42,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":71.136,"qualityControl":"S"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":39,"qualityControl":"V"}}
