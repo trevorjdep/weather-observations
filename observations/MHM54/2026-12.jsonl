@@ -419,3 +419,4 @@
 {"timestamp":"2026-12-21T22:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-6.37,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.346906726979,"qualityControl":"V"}}
 {"timestamp":"2026-12-22T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-6.55,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.053422328915,"qualityControl":"V"}}
 {"timestamp":"2026-12-22T01:00:00+00:00"}
+{"timestamp":"2026-12-22T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-7.11,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":89.728562228684,"qualityControl":"V"}}
