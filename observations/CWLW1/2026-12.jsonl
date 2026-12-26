@@ -461,3 +461,9 @@
 {"timestamp":"2026-12-26T03:15:00+00:00"}
 {"timestamp":"2026-12-26T04:15:00+00:00"}
 {"timestamp":"2026-12-26T05:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":103.464,"qualityControl":"C"}}
+{"timestamp":"2026-12-26T06:15:00+00:00"}
+{"timestamp":"2026-12-26T07:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":124.236,"qualityControl":"S"}}
+{"timestamp":"2026-12-26T08:15:00+00:00"}
+{"timestamp":"2026-12-26T09:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":102.852,"qualityControl":"C"}}
+{"timestamp":"2026-12-26T10:15:00+00:00"}
+{"timestamp":"2026-12-26T11:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":198.9,"qualityControl":"C"}}
