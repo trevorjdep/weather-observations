@@ -467,3 +467,5 @@
 {"timestamp":"2026-12-26T09:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":102.852,"qualityControl":"C"}}
 {"timestamp":"2026-12-26T10:15:00+00:00"}
 {"timestamp":"2026-12-26T11:15:00+00:00","windGust":{"unitCode":"wmoUnit:km_h-1","value":198.9,"qualityControl":"C"}}
+{"timestamp":"2026-12-26T15:15:00+00:00"}
+{"timestamp":"2026-12-26T17:15:00+00:00","windSpeed":{"unitCode":"wmoUnit:km_h-1","value":13.536,"qualityControl":"V"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":128,"qualityControl":"V"}}
