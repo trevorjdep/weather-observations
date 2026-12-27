@@ -518,3 +518,10 @@
 {"timestamp":"2026-12-27T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.34,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.508096806737,"qualityControl":"V"}}
 {"timestamp":"2026-12-27T06:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.51,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.637263766883,"qualityControl":"V"}}
 {"timestamp":"2026-12-27T07:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.3,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.510505803378,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.51,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.872769504919,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.99,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.251974116235,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.16,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.82649973103,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.4,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":89.149269922305,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T12:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.91,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.22477127511,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T13:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.58,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.001827883589,"qualityControl":"V"}}
+{"timestamp":"2026-12-27T14:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.58,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":88.419092277197,"qualityControl":"V"}}
