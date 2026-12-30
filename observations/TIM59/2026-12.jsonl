@@ -570,3 +570,12 @@
 {"timestamp":"2026-12-30T03:00:00+00:00"}
 {"timestamp":"2026-12-30T04:00:00+00:00"}
 {"timestamp":"2026-12-30T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-1.8,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":100,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.42,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":95.221504889721,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T09:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-2.92,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":94.07015623041,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.26,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":93.63132069616,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.86,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.966784763875,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T12:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.83,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.898348396467,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T13:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.67,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":93.117813008146,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T14:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.94,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.82188431419,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T15:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.48,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":93.26858969545,"qualityControl":"V"}}
+{"timestamp":"2026-12-30T16:00:00+00:00"}
