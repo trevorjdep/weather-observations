@@ -1,3 +1,12 @@
 {"timestamp":"2027-01-01T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.85,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":93.107796514738,"qualityControl":"V"}}
 {"timestamp":"2027-01-01T02:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-6.09,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.717836481155,"qualityControl":"V"}}
 {"timestamp":"2027-01-01T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-6.14,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":90.574216750882,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T04:00:00+00:00"}
+{"timestamp":"2027-01-01T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.97,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.427240374525,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T06:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-5.03,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.213846930858,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T07:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.86,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.644230627442,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T08:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.61,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.730794667687,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T09:00:00+00:00"}
+{"timestamp":"2027-01-01T10:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.59,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":92.011601498842,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T11:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.92,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":91.57030964653,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T12:00:00+00:00"}
