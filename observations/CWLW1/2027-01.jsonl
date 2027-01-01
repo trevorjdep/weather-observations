@@ -1,0 +1,2 @@
+{"timestamp":"2027-01-01T00:15:00+00:00","windSpeed":{"unitCode":"wmoUnit:km_h-1","value":10.152,"qualityControl":"V"},"windGust":{"unitCode":"wmoUnit:km_h-1","value":17.064,"qualityControl":"S"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":311,"qualityControl":"V"}}
+{"timestamp":"2027-01-01T03:15:00+00:00","windSpeed":{"unitCode":"wmoUnit:km_h-1","value":21.888,"qualityControl":"V"},"windDirection":{"unitCode":"wmoUnit:degree_(angle)","value":173,"qualityControl":"V"}}
