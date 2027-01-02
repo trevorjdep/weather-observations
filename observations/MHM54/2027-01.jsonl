@@ -20,3 +20,7 @@
 {"timestamp":"2027-01-01T23:00:00+00:00"}
 {"timestamp":"2027-01-02T00:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.65,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":74.468264618509,"qualityControl":"V"}}
 {"timestamp":"2027-01-02T01:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.83,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":82.572244548177,"qualityControl":"V"}}
+{"timestamp":"2027-01-02T02:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-4.29,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":73.946371100639,"qualityControl":"V"}}
+{"timestamp":"2027-01-02T03:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.69,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":68.420491475924,"qualityControl":"V"}}
+{"timestamp":"2027-01-02T04:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.96,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":69.70861973714,"qualityControl":"V"}}
+{"timestamp":"2027-01-02T05:00:00+00:00","temperature":{"unitCode":"wmoUnit:degC","value":-3.4,"qualityControl":"V"},"relativeHumidity":{"unitCode":"wmoUnit:percent","value":63.636598612585,"qualityControl":"V"}}
